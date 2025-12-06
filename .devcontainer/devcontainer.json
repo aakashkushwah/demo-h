@@ -1,0 +1,9 @@
+{
+  "name": "Spring Boot Gradle Dev Container",
+  "dockerFile": "Dockerfile",
+  "context": "..",
+  "forwardPorts": [8080],
+  "remoteUser": "root",
+  "postCreateCommand": "./gradlew build -x test"
+}
+
